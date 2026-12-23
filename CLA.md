@@ -1,6 +1,6 @@
 # Hardstaq Individual Contributor License Agreement
 
-Version 1.0, dated 2026-12-15
+Version 1.1, dated 2026-12-23
 
 Thank you for your interest in contributing to software projects managed by Virgil-Cristian Todea, trading as
 Hardstaq, Vienna, Austria ("We" or "Us").

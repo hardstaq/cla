@@ -5,6 +5,13 @@
         "githubKey": "name",
         "required": true
     },
+    "email": {
+        "title": "Email address",
+        "description": "Where Hardstaq can reach you about this agreement or your contributions.",
+        "type": "string",
+        "githubKey": "email",
+        "required": true
+    },
     "adult": {
         "title": "I am 18 years of age or older",
         "description": "If you are younger, do not sign here: write to todea@hardstaq.com.",

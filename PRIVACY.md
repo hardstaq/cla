@@ -22,7 +22,9 @@ agreement, so it can be corrected without asking anyone to sign again.
 When you sign, cla-assistant.io records:
 
 - your GitHub login and GitHub user id;
-- the full name and the confirmation that you are 18 or older that you enter in the signing form;
+- the full name, the email address and the confirmation that you are 18 or older that you enter in the signing form
+  (it suggests the name and the email address of your GitHub account, the primary address if none is public, and you
+  can change both);
 - the date and time you signed;
 - the organization or repository you signed for, and the GitHub Gist and the revision of it that holds the text you
   accepted (the revision corresponds to the version line in CLA.md).
@@ -37,9 +39,10 @@ the first list.
 ## Why, and on what legal basis
 
 Hardstaq uses the data to know who has accepted the agreement, to merge only contributions that are covered by it,
-and to be able to show, for as long as needed, which rights it holds in the contributions. The legal basis is
-Art. 6(1)(b) GDPR (entering into and performing the agreement) and Art. 6(1)(f) GDPR (Hardstaq's legitimate interest in
-proving the rights it holds in its projects).
+and to be able to show, for as long as needed, which rights it holds in the contributions. It uses the
+email address only to reach you about the agreement or your contributions. The legal basis is Art. 6(1)(b) GDPR
+(entering into and performing the agreement) and Art. 6(1)(f) GDPR (Hardstaq's legitimate interest in proving the
+rights it holds in its projects).
 
 Signing is not required by law. It is required for a contribution to be merged: without a signature, Hardstaq does not
 merge your pull request, and nothing else happens.

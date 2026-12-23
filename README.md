@@ -1,6 +1,6 @@
 # Hardstaq Individual Contributor License Agreement
 
-This repository holds the Hardstaq Individual Contributor License Agreement ([CLA.md](CLA.md)), Version 1.0, which
+This repository holds the Hardstaq Individual Contributor License Agreement ([CLA.md](CLA.md)), Version 1.1, which
 contributors sign once before their first pull request to a Hardstaq project is merged. Hardstaq is the trading name
 of Virgil-Cristian Todea.
 
@@ -21,9 +21,9 @@ This is a summary for convenience; [CLA.md](CLA.md) is what counts.
 ## How to sign
 
 Open your pull request. On your first pull request to any Hardstaq project, the CLA Assistant
-(cla-assistant.io) posts a comment with a link. Follow it, sign in with your GitHub account, give your full name,
-confirm that you are 18 or older and accept the agreement. That is your signature, as the person who holds that
-GitHub account.
+(cla-assistant.io) posts a comment with a link. Follow it, sign in with your GitHub account, give your full name
+and an email address, confirm that you are 18 or older and accept the agreement. That is your signature, as the
+person who holds that GitHub account.
 
 One signature covers every repository of the GitHub organization [hardstaq](https://github.com/hardstaq), for this
 version of the agreement. You are asked again only if a new version of the agreement is published.
