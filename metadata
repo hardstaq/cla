@@ -1,0 +1,14 @@
+{
+    "name": {
+        "title": "Full name",
+        "type": "string",
+        "githubKey": "name",
+        "required": true
+    },
+    "adult": {
+        "title": "I am 18 years of age or older",
+        "description": "If you are younger, do not sign here: write to todea@hardstaq.com.",
+        "type": "boolean",
+        "required": true
+    }
+}
