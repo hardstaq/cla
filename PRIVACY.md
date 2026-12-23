@@ -7,14 +7,15 @@ agreement, so it can be corrected without asking anyone to sign again.
 ## Who is responsible
 
 - **Hardstaq**, that is Virgil-Cristian Todea, trading as Hardstaq, Vienna, Austria, todea@hardstaq.com, is the
-  controller for the data Hardstaq itself uses and keeps (see below).
+  controller for the data Hardstaq itself uses and keeps (see below). Imprint: https://hardstaq.com/imprint.
 - **SAP SE**, Dietmar-Hopp-Allee 16, 69190 Walldorf, Germany, runs cla-assistant.io and is, by its own statement, the
   controller of cla-assistant.io. Requests about your rights go to cla_assistant@sap.com; SAP's data protection
   officer is at privacy@sap.com. What SAP does is described in its privacy statement for cla-assistant.io, linked as
   "Terms of Service & Privacy Policy" at the bottom of https://cla-assistant.io (at the time of writing
-  https://gist.github.com/CLAassistant/3a73e4cd729c9d0a6e30, updated 20.02.2023).
-- **GitHub, Inc.** (USA) hosts the repositories, your pull requests and your GitHub account, under GitHub's own
-  privacy statement.
+  https://gist.github.com/CLAassistant/3a73e4cd729c9d0a6e30, updated 2023-02-20).
+- **GitHub** hosts the repositories, your pull requests and your GitHub account. GitHub, Inc. (USA) or GitHub B.V.
+  (Netherlands) is the controller for that, under GitHub's own privacy statement
+  (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## What data
 
@@ -47,7 +48,8 @@ merge your pull request, and nothing else happens.
 
 Hardstaq does not pass its copy on, except where it has to show its rights (for example to a lawyer, a court or a
 licensee). SAP's recipients, its storage and any transfers outside the European Economic Area are described in SAP's
-privacy statement. GitHub, Inc. is in the USA; its transfers are described in GitHub's privacy statement.
+privacy statement. GitHub, Inc. is in the USA and GitHub B.V. in the Netherlands; their transfers are described in
+GitHub's privacy statement.
 
 ## How long
 

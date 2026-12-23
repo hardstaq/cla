@@ -50,8 +50,8 @@ Questions to todea@hardstaq.com.
 
 | What | Licence |
 | --- | --- |
-| [CLA.md](CLA.md), an adaptation of Harmony HA-CLA-I-ANY 1.0 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt); the Harmony attribution at its end must be kept (the Harmony text itself is CC BY 3.0 Unported) |
-| Everything else in this repository (this README, PRIVACY.md, `metadata`, `scripts/`, `.github/`) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| [CLA.md](CLA.md), an adaptation of Harmony HA-CLA-I-ANY 1.0 | [CC BY 4.0](LICENSE); the Harmony attribution at its end must be kept (the Harmony text itself is CC BY 3.0 Unported) |
+| Everything else in this repository (this README, PRIVACY.md, `metadata`, `scripts/`, `.github/`) | [CC BY 4.0](LICENSE) |
 
 Copyright 2026 Virgil-Cristian Todea (Hardstaq).
 
